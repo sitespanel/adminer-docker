@@ -3,9 +3,9 @@
 # The official image is pinned by tag and digest, so a rebuild never changes what it is built
 # on. To move forward: bump ADMINER_VERSION and the digest together
 # (docker buildx imagetools inspect adminer:<version>-standalone).
-ARG ADMINER_VERSION=6.3.0
+ARG ADMINER_VERSION=6.3.4
 
-FROM adminer:${ADMINER_VERSION}-standalone@sha256:037125c2bc4836b4917d4fd08a16f817eac2848778c4e9aab87a8340aef08dfd
+FROM adminer:${ADMINER_VERSION}-standalone@sha256:fddec136d213b480afcd54831b7c52bf7a6eeb95540dc6f7690a5ac381367d4a
 
 ARG ADMINER_VERSION
 
