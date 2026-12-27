@@ -9,8 +9,8 @@
 image plus Alpine's security updates.
 
 ```bash
-docker pull ghcr.io/sitespanel/adminer:6.3.0
-docker run --rm -p 127.0.0.1:8080:8080 ghcr.io/sitespanel/adminer:6.3.0
+docker pull ghcr.io/sitespanel/adminer:6.3.4
+docker run --rm -p 127.0.0.1:8080:8080 ghcr.io/sitespanel/adminer:6.3.4
 ```
 
 ## What this is, and what it is not
@@ -31,7 +31,7 @@ no fixed release, and SitesPanel needs a database tool whose image passes its vu
 
 | Tag | Adminer | Base |
 |---|---|---|
-| `6.3.0`, `latest` | 6.3.0 | `adminer:6.3.0-standalone` |
+| `6.3.4`, `latest` | 6.3.4 | `adminer:6.3.4-standalone` |
 
 ## Licence
 
